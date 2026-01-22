@@ -1,0 +1,309 @@
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video { margin: 0; padding: 0; border: 0; font-size: 100%; font: inherit; vertical-align: baseline; } /* HTML5 display-role reset for older browsers */ article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section { display: block; } body { line-height: 1; } ol, ul { list-style: none; } blockquote, q { quotes: none; } blockquote:before, blockquote:after, q:before, q:after { content: ''; content: none; } table { border-collapse: collapse; border-spacing: 0; }
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px 8px;
+}
+*{
+    box-sizing: border-box;
+}
+p{
+    line-height: 1.2;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6px;
+}
+#logo{
+    font-size: 28px;
+}
+#menuCon{
+    display: flex;
+    gap: 30px;
+}
+.menuText{
+    text-decoration: none;
+    color: black;
+    border-right: 2px solid black;
+    padding-right: 30px;
+}
+#lastCon{
+    text-decoration: none;
+    color: black;
+}
+#mobMenu{
+    display: none;
+    font-size: 28px;
+}
+#sec1{
+    background-color: #666;
+    min-height: 350px;
+    position: relative;
+
+}
+#sec1Img{
+    position: absolute;
+    left: 5%;
+    top: 20%;
+    right: 5%;
+}
+#sec1Img img{
+    width: 100%;
+    border: 8px solid white;
+}
+#about{
+    background-color: #999;
+    padding: 300px 200px 60px;
+    color: #fff;
+    margin-bottom: 8px;
+}
+#aboutHead{
+    font-size: 28px;
+    margin-left: -10px;
+}
+#aboutCard{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 20px 0px;
+}
+.aboutcards{
+    width: calc(50% - 1*30px/2);
+}
+#sec2{
+    padding: 100px 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background-color: rgb(28, 142, 188);
+    color: #fff;
+    margin-bottom: 8px;
+    text-align: center;
+}
+#sec2 h2{
+    font-size: 28px;
+}
+#sec3{
+    display: flex;
+    gap: 50px;
+    background-color: #999;
+    align-items: center;
+    margin-bottom: 8px;
+    justify-content: center;
+    padding: 50px 200px;
+
+}
+.secIcons{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.secIcons p{
+    color: #fff;
+}
+.icons{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    color: #999;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    
+}
+.icons i{
+    font-size: 26px;
+}
+#sec4{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 50px 200px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #666;
+    color: #fff;
+    gap: 30px;
+    margin-bottom: 8px;
+}
+#sec4Card{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+  
+}
+.sec4Cards{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: calc(25% - 3*50px/4);
+}
+#sec4Head h2{
+    font-size: 28px;
+}
+.sec4Icon i{
+    font-size: 26px;
+}
+.sec4Icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border: 2px solid white;
+    border-radius: 50%;
+}
+.sec4Cards p{
+    font-size: 8px;
+}
+/* .sec4Cards h3{
+    font-size: 24px;
+} */
+#sec5{
+    background-color: #999;
+    color: #fff;
+    padding: 50px 0px;
+}
+#sec5Con{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-wrap: wrap;
+
+}
+.sec5Text{
+    text-decoration: none;
+    border-right: 2px solid white;
+    color: #fff;
+    padding: 0px 20px;
+    font-size: 14px;
+}
+.sec5Last{
+    
+    text-decoration: none;
+    padding: 0px 20px;
+    color: #fff;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+
+@media screen and (max-width:991px){
+    #desMenu{
+        display: none;
+    }
+    #mobMenu{
+        display: block;
+    }
+    #about{
+        padding: 150px 150px 60px;
+    }
+    #sec2{
+        padding: 80px 150px;
+    }
+    #sec3, #sec4{
+        padding: 50px 150px;
+        gap: 40px;
+    }
+    .icons i{
+        font-size: 20px;
+    }
+    .icons{
+        width: 40px;
+        height: 40px;
+    }
+}
+@media screen and (max-width:767px){
+ 
+    #about{
+        padding: 100px 80px 60px;
+    }
+    .aboutcards{
+        width: 100%;
+    }
+    #sec2{
+        padding: 60px 80px;
+    }
+    #sec3,#sec4{
+        padding: 50px 80px;
+        gap: 30px;
+    }
+    .secIcons p{
+        font-size: 14px;
+    }
+    .sec4Cards{
+        width: calc(50% - 1*50px/2);
+    }
+    #sec5Con{
+        flex-direction: column;
+    }
+   
+
+}
+@media screen and (max-width:480px){
+    #sec1{
+        min-height: 260px;
+    }
+    #about{
+        padding: 50px;
+    }
+    .aboutcards{
+        width: 100%;
+    }
+    #aboutCard{
+        padding: 20px 0px;
+    }
+    #aboutCard div:nth-child(4){
+        display: none;
+    }
+    #sec2{
+        padding: 50px 30px;
+    }
+    #sec3{
+        padding: 50px 30px;
+        gap: 16px;
+    }
+    .icons i{
+        font-size: 12px;
+    }
+    .icons{
+        width: 20px;
+        height: 20px;
+    }
+    .secIcons p{
+        font-size: 12px;
+    }
+    #sec4{
+        padding: 50px 30px;
+    }
+    #sec4Card div:nth-child(4){
+        display: none;
+    }
+    #sec4Card div:nth-child(3){
+        display: none;
+    }
+    #sec5Con{
+        flex-direction: column-reverse;
+    }
+    .sec5Con a{
+        font-size: 10px;
+    }
+
+    #sec1Img{
+    left: 10%;
+    top: 25%;
+    right: 10%;
+}
+}
